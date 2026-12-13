@@ -22,7 +22,7 @@ export default function Activity() {
         <div><strong>{data.total}</strong><span>커밋</span></div>
         <div><strong>{data.activeDays}</strong><span>작업한 날</span></div>
         <div><strong>{data.repos.length}</strong><span>저장소</span></div>
-        <div><strong>{data.days[0].date.slice(5).replace('-', '.')}–{data.days.at(-1).date.slice(5).replace('-', '.')}</strong><span>커밋 기간</span></div>
+        <div><strong>{data.days[0].date.slice(5).replace('-', '.')}–{data.days[data.days.length - 1].date.slice(5).replace('-', '.')}</strong><span>커밋 기간</span></div>
       </div>
       <div className="act-cal" role="img" aria-label={`2026년 작업일 ${data.activeDays}일, 커밋 ${data.total}건`}>
         <div className="act-months">{months.map((m, i) => <span key={i}>{m}</span>)}</div>
