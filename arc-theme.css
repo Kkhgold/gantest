@@ -1,5 +1,5 @@
 /* Arc reactor: machined metal, luminous cyan and a quiet engineering HUD. */
-:root{color-scheme:dark;--ink:#e0edf3;--muted:#98b0bf;--paper:#060c13;--mint:#6deaff;--line:#20333f;--dark:#09131e}
+:root{color-scheme:dark;--ink:#e0edf3;--muted:#b3c6d2;--paper:#060c13;--mint:#6deaff;--line:#20333f;--dark:#09131e}
 body{background:radial-gradient(ellipse at 78% 15%,#0b29364d,transparent 40%),var(--paper)}
 body:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:linear-gradient(#4acdeb04 1px,transparent 1px),linear-gradient(90deg,#4acdeb04 1px,transparent 1px);background-size:64px 64px}
 .header{border-bottom:1px solid #6deaff17}.brand-mark{background:#0c2330;color:var(--mint);border:1px solid #6deaff66;border-radius:50%;box-shadow:0 0 20px #31cdec18}.brand-dot{font-size:8px;align-self:center;margin:0;letter-spacing:1.2px;color:#7b9eae;font-weight:400}.nav-contact{border-color:#386476;background:#0c202c}.nav-contact:hover{border-color:var(--mint)}

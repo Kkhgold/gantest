@@ -10,19 +10,34 @@ const TRIPS = [
   { repo: 'dongtan-route', place: '동탄', title: '동탄 롯데 가는 길', note: '나들이 이동 경로 안내', tag: 'KOREA' },
 ];
 
+import data from '../data/activity.js';
+const commits = Object.fromEntries(data.repos.map((r) => [r.name, r]));
+
 export default function Travel() {
   return (
     <section className="section wrap travel" id="travel">
-      <div className="section-label"><span>04 / TRAVEL</span><h2>여행을 좋아하고,<br />일정은 직접 웹으로 만듭니다.</h2>
-        <p className="muted">가고 싶은 곳이 생기면 일정·동선·가격을 정리해 GitHub Pages로 올립니다. 카드를 누르면 실제 페이지가 열립니다.</p></div>
+      <div className="sec-head">
+        <div className="section-label"><span>04 / TRAVEL</span><h2>여행을 좋아하고,<br />일정은 직접 웹으로 만듭니다.</h2>
+          <p className="muted">가고 싶은 곳이 생기면 일정·동선·가격을 정리해 GitHub Pages로 올립니다.</p></div>
+        <aside className="sum-card"><p className="sum-title">여행 프로젝트 요약</p>
+          <dl><dt>프로젝트</dt><dd>{TRIPS.length}개 (일본·베트남·호주·미국·멕시코·국내)</dd>
+          <dt>본인 역할</dt><dd>기획 · 자료 조사 · 페이지 제작 · 배포 (1인)</dd>
+          <dt>사용 기술</dt><dd>HTML · CSS · JavaScript · GitHub Pages</dd>
+          <dt>공통 결과</dt><dd>모바일에서 바로 보는 여행 안내 페이지로 공개</dd></dl></aside>
+      </div>
       <div className="trip-grid">
         {TRIPS.map((t) => (
-          <a key={t.repo} className="trip-card" href={`https://kkhgold.github.io/${t.repo}/`} target="_blank" rel="noopener noreferrer">
+          <div key={t.repo} className="trip-card">
             <span className="trip-tag">{t.tag}</span>
             <h3>{t.title}</h3>
-            <p>{t.note}</p>
-            <span className="trip-place">{t.place} <b>↗</b></span>
-          </a>
+            <dl className="trip-meta">
+              <dt>목적</dt><dd>{t.note}</dd>
+              <dt>역할</dt><dd>기획·제작·배포</dd>
+              <dt>기술</dt><dd>HTML · CSS · JS</dd>
+              <dt>결과</dt><dd>GitHub Pages 공개{commits[t.repo] ? ` · 커밋 ${commits[t.repo].count}건` : ''}</dd>
+            </dl>
+            <span className="trip-links"><a href={`https://kkhgold.github.io/${t.repo}/`} target="_blank" rel="noopener noreferrer">사이트 ↗</a><a href={`https://github.com/Kkhgold/${t.repo}`} target="_blank" rel="noopener noreferrer">저장소 ↗</a></span>
+          </div>
         ))}
       </div>
     </section>

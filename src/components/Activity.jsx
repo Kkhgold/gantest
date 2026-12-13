@@ -16,8 +16,13 @@ export default function Activity() {
   const max = Math.max(...data.repos.map((r) => r.count));
   return (
     <section className="section wrap activity" id="activity">
-      <div className="section-label"><span>05 / GITHUB ACTIVITY</span><h2>GitHub 작업 기록을<br />한곳에 모았습니다.</h2>
-        <p className="muted">공개 저장소 {data.repos.length}개의 커밋 날짜를 모두 합친 기록입니다. ({data.asOf} 기준)</p></div>
+      <div className="sec-head">
+        <div className="section-label"><span>05 / GITHUB ACTIVITY</span><h2>GitHub 작업 기록을<br />한곳에 모았습니다.</h2>
+          <p className="muted">공개 저장소 {data.repos.length}개의 커밋 날짜를 모두 합친 기록입니다. ({data.asOf} 기준)</p></div>
+        <aside className="sum-card"><p className="sum-title">집계 기준 안내</p>
+          <p>GitHub 프로필의 <b>172 contributions</b>와 아래의 <b>{data.total} 커밋</b>은 산정 기준이 다릅니다.</p>
+          <p>프로필 기여도는 커밋 외에 저장소 생성 등 다른 활동도 함께 세고, 아래 숫자는 공개 저장소의 커밋만 날짜별로 센 값입니다.</p></aside>
+      </div>
       <div className="act-stats">
         <div><strong>{data.total}</strong><span>커밋</span></div>
         <div><strong>{data.activeDays}</strong><span>작업한 날</span></div>

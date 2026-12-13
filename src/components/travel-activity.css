@@ -14,3 +14,13 @@
 .act-num,.act-range{color:var(--muted);text-align:right}.act-days{margin-top:20px;font-size:12px;color:var(--muted)}.act-days summary{cursor:pointer;color:#b6d4e3}.act-days ul{columns:2;padding-left:18px;line-height:2}.act-days b{color:var(--ink);font-weight:500;margin-right:6px}
 @media(max-width:900px){.trip-grid{grid-template-columns:1fr 1fr}.act-stats{grid-template-columns:1fr 1fr;row-gap:16px}.act-repo{grid-template-columns:1fr 70px;}.act-bar,.act-range{display:none}.act-days ul{columns:1}}
 @media(max-width:560px){.trip-grid{grid-template-columns:1fr}}
+
+.travel,.activity{padding-inline:clamp(4px,2.5vw,32px)}
+.sec-head{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}
+.sum-card{border:1px solid #2c4a5c;border-radius:6px;background:#0b1b28;padding:24px 26px;font-size:13px;line-height:1.85;color:#c9dbe5}
+.sum-card p{margin:0 0 8px}.sum-card b{color:var(--mint);font-weight:600}.sum-title{font:500 11px 'Space Grotesk',sans-serif;letter-spacing:1.4px;color:var(--mint)!important;margin-bottom:12px!important}
+.sum-card dl,.trip-meta{display:grid;grid-template-columns:64px 1fr;gap:6px 12px;margin:0}.sum-card dt,.trip-meta dt{color:var(--mint);font-size:12px}.sum-card dd,.trip-meta dd{margin:0}
+.trip-meta{font-size:12.5px;line-height:1.7;color:#c9dbe5;flex:1}.trip-meta dt{font-size:11.5px}
+.trip-links{display:flex;gap:16px;font-size:12px;border-top:1px solid var(--line);padding-top:12px}.trip-links a{color:var(--mint)}.trip-links a:hover{text-decoration:underline}
+.trip-card:hover{transform:none}
+@media(max-width:900px){.sec-head{grid-template-columns:1fr;gap:20px}}
